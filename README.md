@@ -54,16 +54,11 @@ A Laravel-based task implementing two separate registration flows (Customer and 
     ```bash
     php artisan key:generate
 
-5. Install JS dependencies and build assets:
-    ```bash
-    npm install
-    npm run dev      # or npm run build for production
-
-6. Create database and run migrations:
+5. Create database and run migrations:
     ```bash
     php artisan migrate
     
-7. Start the local server:
+6. Start the local server:
     ```bash
     php artisan serve
 
